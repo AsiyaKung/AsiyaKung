@@ -60,11 +60,11 @@ status: "Open for Internships, CTF Teams & Collaborations"
 ![TypeScript](https://img.shields.io/badge/TypeScript-0b111a?style=for-the-badge&logo=typescript&logoColor=60a5fa)
 ![HTML](https://img.shields.io/badge/HTML5-0b111a?style=for-the-badge&logo=html5&logoColor=fb923c)
 ![CSS](https://img.shields.io/badge/CSS3-0b111a?style=for-the-badge&logo=css&logoColor=38bdf8)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-0b111a?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8)
 
 ### ⚙️ Frameworks / Runtime & Database
 ![Node.js](https://img.shields.io/badge/Node.js-0b111a?style=for-the-badge&logo=node.js&logoColor=4ade80)
 ![React](https://img.shields.io/badge/React-0b111a?style=for-the-badge&logo=react&logoColor=67e8f9)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-0b111a?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8)
 ![MySQL](https://img.shields.io/badge/MySQL-0b111a?style=for-the-badge&logo=mysql&logoColor=38bdf8)
 ![SQLite](https://img.shields.io/badge/SQLite-0b111a?style=for-the-badge&logo=sqlite&logoColor=a5b4fc)
 
