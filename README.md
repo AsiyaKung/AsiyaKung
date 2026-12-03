@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06090e,50:0c243c,100:0284c7&height=160&section=header&text=AsiyaKung&fontSize=46&fontColor=e6edf6&fontAlignY=38&desc=Cybersecurity%20%E2%80%A2%20Full-Stack%20Dev%20%E2%80%A2%20UI/UX%20%E2%80%A2%20Roblox&descAlignY=62&descColor=38bdf8&animation=fadeIn" width="100%" />
 
 <!-- Typing Animation -->
-<a href="https://e-z.bio/asiyakung">
+<a href="https://asiyakung.dev/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Vayuwat+(AsiyaKung)+%F0%9F%91%8B;Future+Cybersecurity+%26+Red+Teamer;Full-Stack+Web+%26+Roblox+Luau+Developer;Bangkok+University+%E2%80%A2+CS-DS" alt="Typing SVG" />
 </a>
 
